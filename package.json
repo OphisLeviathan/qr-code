@@ -1,0 +1,13 @@
+{
+  "name": "projeto-qrcode",
+  "version": "1.0.0",
+  "description": "kit de utilidades para 3-commerces",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
